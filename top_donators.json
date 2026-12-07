@@ -1,6 +1,14 @@
 [
 	{
-        "name": "Ini-F",
+        "name": "Sev",
         "total_amount": "1 место"
+    },
+    {
+        "name": "Nomed",
+        "total_amount": "2 место"
+    },
+    {
+        "name": "Ini-F",
+        "total_amount": "3 место"
     }
 ]
